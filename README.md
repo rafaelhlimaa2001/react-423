@@ -1,4 +1,4 @@
-# react-423
+pokedex
 Aplicativo web para consultar os 151 primeiros Pokémon, com busca, paginação, página de detalhes e tema claro ou escuro. Os dados vêm da PokeAPI .
 
 Acesse online: https://pokedex-react-o.netlify.app
